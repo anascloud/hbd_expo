@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD Services: Global Study Expo 2026 at The Westin Dhaka</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2-bootstrap-5-theme@1.3.0/dist/select2-bootstrap-5-theme.min.css" />
+    <link rel="icon" type="image/x-icon" href="https://hbdservices.com/public/favicon.ico">
+    <link rel="stylesheet" href="style.css" />
+    
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5LN247FR');</script>
+    <!-- End Google Tag Manager -->
+</head>
+
+<body>
+
+    <!-- ── Top bar ─────────────────────────────────────────────── -->
+    <div class="topbar">
+        <div class="topbar-inner">
+            <div class="topbar-brand">
+                <a href="https://hbdservices.com">
+                    <img src="https://hbdservices.com/public/frontend/images/logo.webp" height="60" alt="HBD Services - Study Abroad">
+                </a>
+            </div>
+            <a href="#register-now" class="btn-pill"><i class="bi bi-arrow-right-circle"></i> Register Now</a>
+        </div>
+    </div>
+
+    <!-- ── Hero ────────────────────────────────────────────────── -->
+    <div class="sec-wrap wrap-tint">
+        <section class="hero">
+                <div class="hero-image">
+                    <img src="banner.jpeg" alt="Global Study Expo 2026 banner" loading="lazy">
+                </div>
+        </section>
+    </div>
+
+    <!-- ── Register form ───────────────────────────────────────── -->
+    <div class="sec-wrap wrap-dots">
+        <section class="block" id="register-now">
+            <div class="row" style="--bs-gutter-x: 90px;">
+                <div class="col-lg-6">
+                    <div class="register-shell">
+                        <div class="register-inner">
+                            <h4 class="header-font">Register with Us</h4>
+                            <div class="sub">Take the next step towards studying abroad</div>
+
+                            <form id="event-form">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <input type="text" name="first_name" class="form-control" placeholder="First Name *" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <input type="text" name="last_name" class="form-control" placeholder="Last Name *" required>
+                                    </div>
+                                </div>
+
+                                <input type="email" name="email" class="form-control" placeholder="Email Address *" required>
+                                <input type="number" name="phone" class="form-control" placeholder="Phone Number *" required>
+
+                                <div class="row mb-3 mt-2">
+                                    <div class="col-md-6">
+                                        <select name="district" class="form-select select2" id="district" data-placeholder="Select District">
+                                            <option value=""></option>
+                                            {{-- your district options --}}
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <select name="sub_district" class="form-select select2" id="sub_district" data-placeholder="Select Sub-District">
+                                            <option value=""></option>
+                                            {{-- your sub-district options --}}
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <select name="aq_exam_name" class="form-control" id="aq_exam_name" required>
+                                    <option value="" disabled selected>What's your highest level of education? *</option>
+                                    <option value="SSC">SSC</option>
+                                    <option value="HSC">HSC</option>
+                                    <option value="Diploma">Diploma</option>
+                                    <option value="O level">O level</option>
+                                    <option value="A level">A level</option>
+                                    <option value="Bachelor's">Bachelor's</option>
+                                    <option value="Hon's">Hon's</option>
+                                    <option value="Master's">Master's</option>
+                                    <option value="MBBS">MBBS</option>
+                                </select>
+
+                                <input type="text" name="aq_college_name" class="form-control d-none" id="aq_college_name" placeholder="Please mention the School/College/University name *">
+
+                                <select name="aq_college_name" id="aq_university_name" class="mb-3 mt-2 form-control d-none" placeholder="Please mention the School/College/University name *">
+                                    <option value="" disabled selected>Please select the institute *</option>
+                                </select>
+
+                                <select name="is_attend_english_proficiency_test" id="is_attend_english_proficiency_test" class="form-select mt-3" required>
+                                    <option value="" disabled selected>Have you given IELTS/PTE/TOEFL? *</option>
+                                    <option value="yes">Yes</option>
+                                    <option value="will_sit">No</option>
+                                </select>
+
+                                <select name="ep_exam_name" id="ep_exam_name" class="form-select d-none">
+                                    <option value="" disabled selected>Which Test have you given? *</option>
+                                    <option value="Ielts">IELTS</option>
+                                    <option value="Pte">PTE</option>
+                                    <option value="Toefl">TOEFL</option>
+                                    <option value="OIETC">OIETC</option>
+                                    <option value="Duolingo">Duolingo</option>
+                                </select>
+
+                                <input type="number" step="0.1" name="ep_overall" id="ep_overall" max="160" class="form-control d-none" placeholder="Please Mention your Overall Score. *">
+
+                                <div id="tentative-date-wrapper" class="mt-2 d-none">
+                                    <label class="form-label">Tentative which month you are planning to sit for the exam? *</label>
+                                    <div class="input-group" style="margin-bottom: 10px;">
+                                        <input type="text" id="ep_tentative_date" name="ep_tentative_date" class="form-control" placeholder="Tentative Exam Date" autocomplete="off" style="margin-bottom: 0px;">
+                                        <span class="input-group-text bg-white">
+                                            <i class="bi bi-calendar-event text-primary"></i>
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <div class="form-check mb-3">
+                                    <input class="form-check-input" type="checkbox" id="consent" required>
+                                    <label class="form-check-label checkbox-label" for="consent">
+                                        I hereby confirm my interest to participate in the event and give permission to contact me for confirmation.
+                                    </label>
+                                </div>
+
+                                <button type="submit" class="btn-register">
+                                    <i class="bi bi-send-fill me-2"></i>Register Now
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 pt-5">
+                        <div class="eyebrow"><i class="bi bi-stars"></i> HBD Global Study Expo</div>
+                        <h1>Global Study Expo 2026 at The Westin Dhaka</h1>
+                        <p class="lede">
+                            Meet official representatives from Australia, New Zealand, Canada, the UK and Malaysia
+                            in one room, and walk away with a personalised plan for your study-abroad journey.
+                        </p>
+                        <div class="hero-badges">
+                            <div class="hero-badge"><i class="bi bi-calendar-date"></i> Thu, 30 July 2026</div>
+                            <div class="hero-badge"><i class="bi bi-clock"></i> 10:00 AM – 5:00 PM</div>
+                            <div class="hero-badge"><i class="bi bi-geo-alt"></i> The Westin Dhaka, Gulshan-2</div>
+                        </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ── Destinations ────────────────────────────────────────── -->
+    <div class="sec-wrap wrap-soft">
+        <section class="block">
+            <div class="section-label"><i class="bi bi-compass"></i> Explore</div>
+            <h2 class="section-title">Meet Representatives From 5 Study Destinations</h2>
+            <p class="section-sub">Talk directly with official university and institution delegates and get on-the-spot guidance for your preferred destination.</p>
+            <div class="dest-row">
+                <div class="dest-chip"><span class="flag">🇦🇺</span> Australia</div>
+                <div class="dest-chip"><span class="flag">🇳🇿</span> New Zealand</div>
+                <div class="dest-chip"><span class="flag">🇨🇦</span> Canada</div>
+                <div class="dest-chip"><span class="flag">🇬🇧</span> United Kingdom</div>
+                <div class="dest-chip"><span class="flag">🇲🇾</span> Malaysia</div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ── Why attend ──────────────────────────────────────────── -->
+    <div class="sec-wrap wrap-dots">
+        <section class="block">
+            <div class="section-label"><i class="bi bi-award"></i> Why Attend</div>
+            <h2 class="section-title">Everything You Need, Under One Roof</h2>
+            <p class="section-sub">From assessments to visa guidance, the expo is built to move your application forward on the day.</p>
+            <div class="why-grid">
+                <div class="why-card"><div class="why-icon"><i class="bi bi-mortarboard-fill"></i></div><span>Meet 90+ top universities from around the world</span></div>
+                <div class="why-card"><div class="why-icon"><i class="bi bi-file-earmark-check-fill"></i></div><span>On-the-spot assessment & application</span></div>
+                <div class="why-card"><div class="why-icon"><i class="bi bi-person-workspace"></i></div><span>Expert guidance on courses & admissions</span></div>
+                <div class="why-card"><div class="why-icon"><i class="bi bi-passport-fill"></i></div><span>VISA-related information</span></div>
+                <div class="why-card"><div class="why-icon"><i class="bi bi-briefcase-fill"></i></div><span>Post-study work permit of up to 5 years</span></div>
+                <div class="why-card"><div class="why-icon"><i class="bi bi-award-fill"></i></div><span>Scholarships of up to 100%</span></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ── Stats ───────────────────────────────────────────────── -->
+    <div class="sec-wrap wrap-white">
+        <section class="block">
+            <div class="stats-band">
+                <div><div class="stat-num">90+</div><div class="stat-label">Universities Attending</div></div>
+                <div><div class="stat-num">5</div><div class="stat-label">Study Destinations</div></div>
+                <div><div class="stat-num">100%</div><div class="stat-label">Scholarships Available</div></div>
+                <div><div class="stat-num">1</div><div class="stat-label">Day To Apply On The Spot</div></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ── Map ─────────────────────────────────────────────────── -->
+    <div class="sec-wrap wrap-white">
+        <section class="block">
+            <div class="section-label"><i class="bi bi-geo-alt-fill"></i> Location</div>
+            <h2 class="section-title">Find Us at The Westin Dhaka</h2>
+            <div class="map-card">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.7114350606794!2d90.41214257613179!3d23.793287978641008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7a72f17bb83%3A0x57188ff62fd95026!2sThe%20Westin%20Dhaka!5e0!3m2!1sen!2sbd!4v1783585121795!5m2!1sen!2sbd" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </section>
+    </div>
+
+    <!-- ── Attending institutions ──────────────────────────────── -->
+    <div class="sec-wrap wrap-dots">
+        <section class="block">
+            <div class="section-label"><i class="bi bi-buildings"></i> Attending</div>
+            <h2 class="section-title">Institutions You'll Meet</h2>
+            <div class="logo-scroll">
+                <div class="logo-track" id="logoTrack">
+                    <div class="partner-logo">
+                        <svg width="200" height="60" viewBox="0 0 200 60">
+                            <rect x="10" y="10" width="40" height="40" fill="#a02226" />
+                            <text x="60" y="35" font-family="Arial" font-size="18" font-weight="bold" fill="#a02226">MACQUARIE</text>
+                            <text x="60" y="50" font-family="Arial" font-size="12" fill="#666">UNIVERSITY</text>
+                        </svg>
+                    </div>
+                    <div class="partner-logo">
+                        <svg width="200" height="60" viewBox="0 0 200 60">
+                            <path d="M 20 30 Q 30 10 40 30 Q 30 50 20 30" fill="#003087" stroke="#003087" stroke-width="2" />
+                            <text x="50" y="28" font-family="Georgia" font-size="20" font-weight="bold" fill="#003087">Adelaide</text>
+                            <text x="50" y="45" font-family="Georgia" font-size="14" fill="#003087">University</text>
+                        </svg>
+                    </div>
+                    <div class="partner-logo">
+                        <svg width="200" height="60" viewBox="0 0 200 60">
+                            <circle cx="30" cy="30" r="20" fill="#8b1538" />
+                            <text x="60" y="35" font-family="Arial" font-size="18" font-weight="bold" fill="#8b1538">QUEENSLAND</text>
+                        </svg>
+                    </div>
+                    <div class="partner-logo">
+                        <svg width="200" height="60" viewBox="0 0 200 60">
+                            <rect x="10" y="15" width="30" height="30" fill="#00a9ce" />
+                            <text x="50" y="35" font-family="Arial" font-size="18" font-weight="bold" fill="#00a9ce">MONASH</text>
+                        </svg>
+                    </div>
+                    <div class="partner-logo">
+                        <svg width="200" height="60" viewBox="0 0 200 60">
+                            <polygon points="30,15 40,25 30,35 20,25" fill="#002f5f" />
+                            <text x="50" y="35" font-family="Arial" font-size="18" font-weight="bold" fill="#002f5f">MELBOURNE</text>
+                        </svg>
+                    </div>
+                    <!-- duplicated set for seamless marquee loop -->
+                    <div class="partner-logo">
+                        <svg width="200" height="60" viewBox="0 0 200 60">
+                            <rect x="10" y="10" width="40" height="40" fill="#a02226" />
+                            <text x="60" y="35" font-family="Arial" font-size="18" font-weight="bold" fill="#a02226">MACQUARIE</text>
+                            <text x="60" y="50" font-family="Arial" font-size="12" fill="#666">UNIVERSITY</text>
+                        </svg>
+                    </div>
+                    <div class="partner-logo">
+                        <svg width="200" height="60" viewBox="0 0 200 60">
+                            <path d="M 20 30 Q 30 10 40 30 Q 30 50 20 30" fill="#003087" stroke="#003087" stroke-width="2" />
+                            <text x="50" y="28" font-family="Georgia" font-size="20" font-weight="bold" fill="#003087">Adelaide</text>
+                            <text x="50" y="45" font-family="Georgia" font-size="14" fill="#003087">University</text>
+                        </svg>
+                    </div>
+                    <div class="partner-logo">
+                        <svg width="200" height="60" viewBox="0 0 200 60">
+                            <circle cx="30" cy="30" r="20" fill="#8b1538" />
+                            <text x="60" y="35" font-family="Arial" font-size="18" font-weight="bold" fill="#8b1538">QUEENSLAND</text>
+                        </svg>
+                    </div>
+                    <div class="partner-logo">
+                        <svg width="200" height="60" viewBox="0 0 200 60">
+                            <rect x="10" y="15" width="30" height="30" fill="#00a9ce" />
+                            <text x="50" y="35" font-family="Arial" font-size="18" font-weight="bold" fill="#00a9ce">MONASH</text>
+                        </svg>
+                    </div>
+                    <div class="partner-logo">
+                        <svg width="200" height="60" viewBox="0 0 200 60">
+                            <polygon points="30,15 40,25 30,35 20,25" fill="#002f5f" />
+                            <text x="50" y="35" font-family="Arial" font-size="18" font-weight="bold" fill="#002f5f">MELBOURNE</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ── Previous expo / highlights ──────────────────────────── -->
+    <div class="sec-wrap wrap-tint">
+        <section class="block">
+            <div class="section-label"><i class="bi bi-clock-history"></i> Latest Expo</div>
+            <h2 class="section-title">Highlights From Our Previous Expos</h2>
+            <p class="section-sub">A look back at past HBD Services study fairs — thousands of students met their future universities face-to-face.</p>
+            <div class="expo-grid" id="expo-wrapper">
+                <div class="col-12 text-center py-4" id="expo-loading">
+                    <p class="mb-0">Loading expos...</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="site-footer text-center">
+        <div>Copyright © 2026 HBD Services | All Rights Reserved</div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('.select2').select2({
+                theme: 'bootstrap-5',
+                placeholder: function() {
+                    return $(this).data('placeholder');
+                },
+                allowClear: true
+            });
+            $('input[type="number"]').on('input', function () {
+                const max = parseFloat($(this).attr('max'));
+                if (!isNaN(max) && parseFloat(this.value) > max) {
+                    this.value = max;
+                }
+            });
+        });
+
+        const form = $('#event-form');
+        const api = 'http://portal.hbdservices.com/api/';
+        // const api = 'http://127.0.0.1:8000/api/';
+        const is_attend_english_proficiency_test = $('#is_attend_english_proficiency_test');
+        const ep_exam_name = $('#ep_exam_name');
+        const ep_overall = $('#ep_overall');
+        const aq_exam_name = $('#aq_exam_name');
+        const aq_college_name = $('#aq_college_name');
+        const aq_university_name = $('#aq_university_name');
+        const tentativeWrapper = $('#tentative-date-wrapper');
+
+        const universities = fetch(api + 'universities')
+            .then(res => res.json())
+            .then(data => {
+                data.universities.forEach(u => {
+                    $('#aq_university_name').append(new Option(u.university_name, u.id));
+                });
+            })
+            .catch(err => console.error('Error fetching universities:', err));
+
+        const districts = fetch(api + 'districts')
+            .then(res => res.json())
+            .then(data => {
+                data.districts.forEach(d => {
+                    $('#district').append(new Option(d.district_name, d.id));
+                });
+            })
+            .catch(err => console.error('Error fetching districts:', err));
+
+        const subDistricts = [];
+        $('#district').on('change', function() {
+            $('#sub_district').empty().append(new Option('', '')); // Clear previous options
+        });
+        $('#district').on('change', function() {
+            const districtId = $(this).val();
+            if (districtId) {
+                $('#sub_district').empty();
+                fetch(api + 'sub-districts/' + districtId)
+                    .then(res => res.json())
+                    .then(data => {
+                        data.subDistricts.forEach(sd => {
+                            $('#sub_district').append(new Option(sd.thana_name, sd.id));
+                        });
+                    })
+                    .catch(err => console.error('Error fetching sub-districts:', err));
+            }
+        });
+
+        const EmailDomainValidator = (() => {
+            const emailRegex = /^[a-zA-Z0-9._%+-]+@([a-zA-Z-]+\.)+[a-zA-Z]{2,}$/;
+            let allowedDomains = [];
+
+            fetch(api + 'email-domains')
+                .then(response => response.json())
+                .then(data => {
+                    allowedDomains = data.domains;
+                    $('input[name="email"]').prop('disabled', false);
+                })
+                .catch(error => {
+                    console.error('Error fetching allowed email domains:', error);
+                });
+
+            function isValid(email) {
+                if (!emailRegex.test(email)) return false;
+                const domain = email.split('@')[1].toLowerCase();
+                return allowedDomains.includes(domain);
+            }
+
+            return { isValid };
+        })();
+
+        $('input[name="email"]')
+            .on('input', function () {
+                const email = this.value;
+                if (EmailDomainValidator.isValid(email)) {
+                    $(this).removeClass('is-invalid').addClass('is-valid');
+                    $('.btn-register').removeAttr('disabled');
+                } else {
+                    $(this).removeClass('is-valid').addClass('is-invalid');
+                    $('.btn-register').attr('disabled', 'disabled');
+                }
+            });
+
+        is_attend_english_proficiency_test.on('change', function() {
+            if (this.value === 'will_sit') {
+                tentativeWrapper.removeClass('d-none');
+                ep_exam_name.attr('required', false);
+                $('#tentative-date-wrapper #ep_tentative_date').attr('required', true);
+            } else {
+                tentativeWrapper.addClass('d-none');
+                $('#tentative-date-wrapper #ep_tentative_date').attr('required', false);
+                if (this.value === 'yes') {
+                    ep_exam_name.removeClass('d-none');
+                    ep_exam_name.attr('required', true);
+                }
+            }
+        });
+
+        ep_exam_name.on('change', function() {
+            if (this.value) {
+                ep_overall.removeClass('d-none');
+                ep_overall.attr('required', true);
+            } else {
+                ep_overall.addClass('d-none');
+                ep_overall.attr('required', false);
+            }
+        });
+
+        aq_exam_name.on('change', function () {
+            if (["Bachelor's", "Hon's", "Master's", "MBBS"].includes(this.value)) {
+                aq_university_name.removeClass('d-none');
+                aq_university_name.attr('required', true);
+                aq_college_name.attr('required', false);
+                aq_college_name.addClass('d-none');
+
+                if (!aq_university_name.hasClass('select2-hidden-accessible')) {
+                    aq_university_name.select2({
+                        width: '100%',
+                        theme: 'bootstrap-5',
+                        placeholder: function() {
+                            return $(this).data('placeholder');
+                        },
+                        allowClear: true
+                    });
+                }
+            } else {
+                aq_university_name.addClass('d-none');
+                aq_university_name.attr('required', false);
+                aq_college_name.attr('required', true);
+                aq_college_name.removeClass('d-none');
+                if (aq_university_name.hasClass('select2-hidden-accessible')) {
+                    aq_university_name.select2('destroy');
+                }
+            }
+        });
+
+        flatpickr("#ep_tentative_date", {
+            dateFormat: "d-m-Y",
+            minDate: "today",
+            allowInput: true
+        });
+
+        form.submit(function(e) {
+            e.preventDefault();
+
+            const q = new FormData(this);
+
+            const academicQualifications = {
+                exam_name: q.get('aq_exam_name') || '',
+                institute: q.get('aq_college_name') || '',
+                passing_year: '',
+                group: '',
+                GPA: ''
+            };
+            let english_proficiency = {
+                exam_name: q.get('ep_exam_name') || '',
+                passing_year: '',
+                overall: q.get('ep_overall') || '',
+                listening: '',
+                reading: '',
+                writing: '',
+                speaking: ''
+            };
+
+            if (q.get('ep_tentative_date')) {
+                english_proficiency.tentative_exam_date = q.get('ep_tentative_date');
+            }
+
+            const payload = {
+                first_name: q.get('first_name') || null,
+                last_name: q.get('last_name') || null,
+                phone: q.get('phone') || null,
+                email: q.get('email') || null,
+
+                district: q.get('district') || null,
+                sub_district: q.get('sub_district') || null,
+                academicQualifications: [academicQualifications],
+                english_proficiency: [english_proficiency],
+                is_attend_english_proficiency_test: q.get('is_attend_english_proficiency_test') || null,
+                tentative_exam_date: q.get('ep_tentative_date') || null,
+                insert_from: 'Event Registration Form',
+                sources: ["4"],
+                tags: ["119"],
+                status: 'Inactive'
+            };
+
+            if (q.get('phone') && q.get('phone').length >= 11) {
+                $.ajax({
+                    url: api + 'leads',
+                    method: 'POST',
+                    data: JSON.stringify(payload),
+                    contentType: 'application/json',
+                    success(res) {
+                        console.log('Lead created:', res);
+                        // Log to Google Sheet (no CORS preflight needed with text/plain)
+                        navigator.sendBeacon(
+                            'https://script.google.com/a/macros/hbdservices.com/s/AKfycbxWG9k_AyGcBzR3-hHHe0uZ0bmnTVRaFm_Q2yxVYPQOykhwoAM-uSqiN7iDFyrVkVqwEA/exec',
+                            new Blob([JSON.stringify(payload)], { type: 'text/plain' })
+                        );
+                        toastr.success('Your registration has been submitted successfully!');
+                        form[0].reset();
+                    },
+                    error(xhr) {
+                        console.error('Lead creation failed:', xhr.responseText);
+                        toastr.error('Failed to submit registration. Please try again!');
+                    }
+                });
+            } else {
+                toastr.warning('Please enter a valid phone number with at least 11 digits.');
+            }
+            toastr.options = {
+                "closeButton": true,
+                "debug": false,
+                "newestOnTop": true,
+                "progressBar": true,
+                "positionClass": "toast-top-right",
+                "preventDuplicates": true,
+                "showDuration": "300",
+                "hideDuration": "1000",
+                "timeOut": "5000",
+                "extendedTimeOut": "1000",
+                "showEasing": "swing",
+                "hideEasing": "linear",
+                "showMethod": "fadeIn",
+                "hideMethod": "fadeOut"
+            };
+        });
+    </script>
+    <script>
+    $(document).ready(function () {
+        $.ajax({
+            url: '/data.json',
+            method: 'GET',
+            dataType: 'json',
+            success: function (response) {
+                const events = Array.isArray(response) ? response : (response.events || []);
+                const wrapper = $('#expo-wrapper');
+                $('#expo-loading').remove();
+
+                if (!events.length) {
+                    wrapper.html('<p class="text-center text-muted">No previous expos to show.</p>');
+                    return;
+                }
+
+                // Show the most recent 4 events
+                const recentEvents = events.slice(0, 4);
+                let html = '';
+
+                recentEvents.forEach(function (event) {
+                    const title = event.title || 'Untitled Event';
+                    const details = event.details || {};
+                    const date = details.date || '';
+                    const description = details.description || '';
+                    const eventType = details.event_type || 'Recap';
+                    const bannerImg = 'https://hbdservices.com/public/frontend/images/expo/' + event.banner;
+
+                    const shortDescription = description.length > 110
+                        ? description.substring(0, 110) + '…'
+                        : description;
+
+                    html += `
+                        <div class="expo-card">
+                            <div class="expo-thumb">
+                                <span class="expo-tag">${eventType}</span>
+                                ${bannerImg
+                                    ? `<img src="${bannerImg}" alt="${title}">`
+                                    : `<i class="bi bi-images"></i>`
+                                }
+                            </div>
+                            <div class="expo-body">
+                                ${date ? `<div class="expo-date"><i class="bi bi-calendar-event"></i> ${date}</div>` : ''}
+                                <h5>${title}</h5>
+                                <p>${shortDescription}</p>
+                            </div>
+                        </div>
+                    `;
+                });
+
+                wrapper.html(html);
+            },
+            error: function (xhr, status, error) {
+                console.error('Error fetching expo data:', error);
+                $('#expo-loading').remove();
+                $('#expo-wrapper').html('<p class="text-center text-danger">Failed to load past expos.</p>');
+            }
+        });
+    });
+</script>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5LN247FR"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+</body>
+</html>

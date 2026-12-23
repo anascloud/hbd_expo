@@ -523,8 +523,20 @@ section.block {
     align-items: center;
 }
 
-/* ── Previous expo / highlights ──────────────────────────── */
-.expo-grid {
+/* ── Previous expo / highlights carousel ────────────────── */
+#expoCarousel {
+    position: relative;
+}
+
+#expoCarousel .carousel-inner {
+    padding: 0;
+}
+
+#expoCarousel .carousel-item {
+    transition: transform 0.5s ease-in-out;
+}
+
+.expo-row {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 18px;
@@ -537,11 +549,62 @@ section.block {
     border: 1px solid var(--line);
     box-shadow: 0 6px 16px rgba(29, 41, 124, .05);
     transition: transform .15s ease, box-shadow .15s ease;
+    display: block;
+    text-decoration: none;
+    color: inherit;
 }
 
 .expo-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 14px 26px rgba(29, 41, 124, .1);
+}
+
+#expoCarousel .carousel-control-prev,
+#expoCarousel .carousel-control-next {
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    opacity: 1;
+    background: none;
+    text-shadow: none;
+    filter: none;
+}
+
+#expoCarousel .carousel-control-prev-icon,
+#expoCarousel .carousel-control-next-icon {
+    display: none;
+}
+
+#expoCarousel .carousel-control-prev {
+    left: 12px;
+}
+
+#expoCarousel .carousel-control-next {
+    right: 12px;
+}
+
+.expo-arrow {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--navy);
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(29, 41, 124, .08);
+    transition: background .15s ease, color .15s ease, transform .15s ease;
+}
+
+.expo-arrow:hover {
+    background: var(--navy);
+    color: #fff;
+    transform: scale(1.08);
 }
 
 .expo-card .expo-thumb {
@@ -675,7 +738,7 @@ footer.site-footer a:hover {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .expo-grid {
+    .expo-row {
         grid-template-columns: repeat(2, 1fr);
     }
 }
@@ -699,7 +762,12 @@ footer.site-footer a:hover {
         text-align: center;
     }
 
-    .expo-grid {
+    .expo-row {
         grid-template-columns: 1fr;
+    }
+
+    #expoCarousel .carousel-control-prev,
+    #expoCarousel .carousel-control-next {
+        display: none;
     }
 }
